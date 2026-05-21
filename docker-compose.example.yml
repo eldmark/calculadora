@@ -1,0 +1,9 @@
+services:
+  calculadora:
+    build:
+      context: .
+    image: calculadora-web:latest
+    container_name: calculadora-web
+    restart: unless-stopped
+    ports:
+      - "${APP_PORT:-8080}:80"
